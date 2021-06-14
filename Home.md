@@ -64,7 +64,7 @@ It can give us fun and meaningful memories to reminisce about loved ones.
 
 | Do you want Quality? or Time? |
 | ----------------------------- |
-| ![quality](https://user-images.githubusercontent.com/67234937/121909041-8402c900-cd68-11eb-94b3-b42575d0822f.jpg) |
+| ![ezgif com-gif-maker](https://user-images.githubusercontent.com/67234937/121912528-9f230800-cd6b-11eb-8a77-96dc51d1022b.jpg) |
 
 * ### Re:Mind
 * Easy to Use
