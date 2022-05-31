@@ -1,76 +1,10 @@
-### Graduation Project - Re:Mind [Flask (Model)]
+### Graduation Project - Re:Mind
 ***
 
 * ### [Graduation Project Proposal(Youtube) - Re:Mind](https://youtu.be/V59beXzW11Y)
 * ### [Graduation Project Implementation(Youtube) - Re:Mind](https://youtu.be/JECVPx8Vpys)
-* ### [Graduation Project Final(Youtube) - Re:Mind]()
-
-***
-In order to use Re:Mind's Service, the Flutter must be installed in addition to the Flask Model. <br>
-Please go to the link and install the Flutter. <br>
-[Re:Mind Flutter Wiki Page](https://github.com/kozeldark/Flutter/wiki)
-
-# Re:Mind [Model] Setting
-
-## Setting Computer
-
-### Require *Nvidia* GPU
-
-### Install Cuda Toolkit(After Check your Graphic card, install 10.2 version)
-
-[CUDA Toolkit 10.2 Download](https://developer.nvidia.com/cuda-10.2-download-archive?target_os=Windows&target_arch=x86_64&target_version=10&target_type=exenetwork)
-
-### After Sign in, install cuDNN with same Cuda Toolkit
-
-[](https://developer.nvidia.com/rdp/cudnn-download#a-collapse714-92)
-
-### Install Anaconda
-
-[https://www.anaconda.com/](https://www.anaconda.com/)
-
-Implement command on Anaconda prompt
-
-**Simswap Preparation**
-
-```python
-conda create -n simswap python=3.6
-conda activate simswap
-conda install pytorch==1.8.0 torchvision==0.9.0 torchaudio==0.8.0 cudatoolkit=10.2 -c pytorch
-(option): pip install --ignore-installed imageio
-pip install insightface==0.2.1 onnxruntime moviepy
-(option): pip install onnxruntime-gpu
-```
-
-Open **VScode**, and press  Ctrl+Shift+P
-
-*Python: Select Interpreter* → Python 3.6.13(’simswap’) 선택
-
-*Terminal: Select Default Profile* → Command prompt 선택
-
-**Pretrained model**
-
-There are two archive files in the drive: **checkpoints.zip** and **arcface_checkpoint.tar**
-
-- **Copy the arcface_checkpoint.tar into ./arcface_model**
-- **Unzip checkpoints.zip, place it in the root dir ./**
-
-[[Google Drive]](https://drive.google.com/drive/folders/1jV6_0FIMPC53FZ2HzZNJZGMe55bbu17R?usp=sharing) [[Baidu Drive]](https://pan.baidu.com/s/1wFV11RVZMHqd-ky4YpLdcA)
-
-**Wav2Lip Preparation**
-
-```python
-pip install -r requirements.txt
-```
-
-Face detection [pre-trained model](https://www.adrianbulat.com/downloads/python-fan/s3fd-619a316812.pth)
- should be downloaded to `face_detection/detection/sfd/s3fd.pth`
-
-**Spleeter Preparation**
-
-```python
-conda install -c conda-forge ffmpeg libsndfile
-pip install spleeter
-```
+* ### [Graduation Project Faceswap Demo(Youtube) - Re:Mind](https://youtu.be/Powcvba2DL8)
+* ### [Graduation Project Faceswap + Wav2Lip Demo(Youtube) - Re:Mind](https://youtu.be/39xPC3CapwU)
 
 ***
 > Table Of Contents <br>
@@ -185,15 +119,16 @@ It can give us fun and meaningful memories to reminisce about loved ones.
 
 | Model - Voice Extraction [(Reference.Spleeter)](https://github.com/deezer/spleeter) |
 | --------------------------------------------- |
-| Main (In Lip-Syncing) <br> ![image](https://user-images.githubusercontent.com/67234937/146107290-7f0ce79d-f0e2-4e15-a414-9042ba8fedaf.png) |
+| Main (In Lip-Syncing) <br> ![image](https://user-images.githubusercontent.com/77625823/171043328-f360821b-2bd8-4ad9-89b6-caa55fef2e0b.png) |
 
 | Flask (Backend) |
 | --------------- |
-| 1. Gif transformation <br> ![image](https://user-images.githubusercontent.com/67234937/146107384-8283c5ad-6ad2-42c5-849c-c6c038936f59.png) <br> 2. MP4 transformation <br> ![image](https://user-images.githubusercontent.com/67234937/146107419-561deab3-0bca-4944-8448-d86198fbcac1.png) |
+| 1. Gif transformation <br> ![image](https://user-images.githubusercontent.com/77625823/171043511-d0048e22-f3fb-42a0-bb0a-375a5e5987d0.png) <br> 2. MP4 transformation <br> ![image](https://user-images.githubusercontent.com/77625823/171043785-ce353923-f173-4aa4-8b66-10af79080ca4.png) |
 
 | Flutter (Frontend) |
 | ------------------ |
-| Modeling -> Return the Result <br> ![image](https://user-images.githubusercontent.com/67234937/146107497-37d72bf4-912c-437a-af0c-b2d012129540.png) |
+| Modeling -> Return the Result <br> ![image](https://user-images.githubusercontent.com/77625823/171043953-d5896fb2-4466-4165-b8d6-d433dfc30065.png)![image](https://user-images.githubusercontent.com/77625823/171043995-c54d609f-ef07-4308-8923-a2cef0a6c21e.png)
+ |
 
 ### 1st Mentoring Feedback
 * 1. Processing speed, model capacity problem <br> -> Lightweight model
@@ -232,18 +167,25 @@ It can give us fun and meaningful memories to reminisce about loved ones.
 
 | Flutter Demo |
 | ------------ |
-| ![image](https://user-images.githubusercontent.com/67234937/146108943-b79eecef-bef3-4146-8073-cf1de3172f45.png) |
-| ![image](https://user-images.githubusercontent.com/67234937/146108988-04478a20-4a2f-4e28-8e3e-3515ef2bf2df.png) |
-| ![image](https://user-images.githubusercontent.com/67234937/146109007-d1033b62-f127-4f9d-9da6-0129e35cda90.png) |
-| ![image](https://user-images.githubusercontent.com/67234937/146109024-6a0d5d86-03a6-4453-b58a-9f8cc5665a92.png) |
+[Re:Mind Flutter Wiki Page](https://github.com/kozeldark/Flutter/wiki)
+
 
 | Gif Template Demo |
 | ----------------- |
 | Source - ![image](https://user-images.githubusercontent.com/67234937/146109083-e55e437a-8cf0-4900-8977-138a89fd9b65.png) target - ![그림1](https://user-images.githubusercontent.com/67234937/146109210-5b15ffb9-9623-42a3-8eac-4c17d11e1d16.gif) = Result Gif file - ![ezgif com-gif-maker](https://user-images.githubusercontent.com/67234937/146109353-a72edd45-8c65-42ce-a038-72722eeadd25.gif) |
 
+| Select template | Flask model running | Result |
+| ------------------ | --------------- | --------------- |
+|![flutter1_1](https://user-images.githubusercontent.com/77625823/171152458-93341d08-e67c-4bde-9f41-bbe87d536a10.gif)| ![flutter1_3](https://user-images.githubusercontent.com/77625823/171152573-64e1dbd8-45df-4274-96c4-f91c3cad2635.gif)| ![flutter1_2](https://user-images.githubusercontent.com/77625823/171152636-8ba2fc21-4414-40dc-81ba-bd6084296881.gif)|
+
+
 | MP4 (Video) Template Demo |
 | ------------------------- |
 | Source - ![image](https://user-images.githubusercontent.com/67234937/146109479-9738f0dd-7f9c-4769-911c-66cd1eb660a5.png) + Source Voice File ![image](https://user-images.githubusercontent.com/67234937/146109518-6608991e-301d-4d0a-95b4-e11cb07186ec.png) <br> = Result MP4 file - https://user-images.githubusercontent.com/67234937/146109628-a4bffe50-59e5-4ec2-adb5-62d9ca995947.mp4 |
+
+| Select template | Flask model running | Result |
+| ------------------ | --------------- | --------------- |
+|![flutter1](https://user-images.githubusercontent.com/77625823/171154865-436372fc-858d-4e54-8c79-c2ebb60db2c0.gif) | (Simswap)![flutter3](https://user-images.githubusercontent.com/77625823/171154936-50e27e33-e287-4d97-a68b-0fa7181c17c3.gif) (Wav2Lip)![flutter4](https://user-images.githubusercontent.com/77625823/171155009-1a3c56f1-28fe-4fd6-afb6-3fbde813c643.gif) | ![flutter2](https://user-images.githubusercontent.com/77625823/171155090-f18ace8a-d25b-4894-bea7-429dcd0a8b5f.gif)|
 
 ***
 # 6. Role and Plan
@@ -253,13 +195,8 @@ It can give us fun and meaningful memories to reminisce about loved ones.
 * Role
 
 <table>
-<tr> <td>심우석(201636417)</td> <td>qkqh8639@gmail.com</td> <td>Lightweight, Flutter, Documentation</td> </tr>
-<tr> <td>오찬희(201735855)</td> <td>fasvvc@gmail.com</td> <td>Modeling, Lightweight, Documentation</td> </tr>
-<tr> <td>김다혜(201835414)</td> <td>ekgp3987@naver.com</td> <td>Modeling, Flutter, Documentation</td> </tr>
-<tr> <td>선다혜(201835466)</td> <td>adad05011@gachon.ac.kr</td> <td>Modeling, LightWeight, Documentation</td> </tr>
+<tr> <td>심우석(201636417)</td> <td>Model Lightweight(Parameter optimization), Server, Flutter</td> </tr>
+<tr> <td>오찬희(201735855)</td> <td>Model Lightweight(Parameter optimization), Modeling, Server, Flutter</td> </tr>
+<tr> <td>김다혜(201835414)</td> <td>Modeling, Flutter</td> </tr>
+<tr> <td>선다혜(201835466)</td> <td>Model Lightweight(Parameter optimization), Modeling, Flutter</td> </tr>
 </table>
-
-***
-### Copyright
-The file above is open source. Please contact us by [email](qkqh8639@gmail.com) <br>
-if you would like commercial use, except for non-commercial use.
