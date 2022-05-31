@@ -7,6 +7,62 @@
 * ### [Graduation Project Faceswap + Wav2Lip Demo(Youtube) - Re:Mind](https://youtu.be/39xPC3CapwU)
 
 ***
+# Re:Mind Setting
+
+## Setting computer
+
+### Require *Nvidia* GPU
+
+### Install Cuda Toolkit(After Check your Graphic card, install 10.2 version)
+
+[CUDA Toolkit 10.2 Download](https://developer.nvidia.com/cuda-10.2-download-archive?target_os=Windows&target_arch=x86_64&target_version=10&target_type=exenetwork)
+
+### After Sign in, install cuDNN with same Cuda Toolkit
+
+[](https://developer.nvidia.com/rdp/cudnn-download#a-collapse714-92)
+
+### Install Anaconda
+
+[https://www.anaconda.com/](https://www.anaconda.com/)
+
+Implement command on Anaconda prompt
+
+**Simswap Preparation**
+
+```python
+conda create -n simswap python=3.6
+conda activate simswap
+conda install pytorch==1.8.0 torchvision==0.9.0 torchaudio==0.8.0 cudatoolkit=10.2 -c pytorch
+(option): pip install --ignore-installed imageio
+pip install insightface==0.2.1 onnxruntime moviepy
+(option): pip install onnxruntime-gpu
+```
+
+Open **VScode**, and press  Ctrl+Shift+P
+
+*Python: Select Interpreter* → Python 3.6.13(’simswap’) 선택
+
+*Terminal: Select Default Profile* → Command prompt 선택
+
+**Pretrained model**
+
+There are two archive files in the drive: **checkpoints.zip** and **arcface_checkpoint.tar**
+
+- **Copy the arcface_checkpoint.tar into ./arcface_model**
+- **Unzip checkpoints.zip, place it in the root dir ./**
+
+[[Google Drive]](https://drive.google.com/drive/folders/1jV6_0FIMPC53FZ2HzZNJZGMe55bbu17R?usp=sharing) [[Baidu Drive]](https://pan.baidu.com/s/1wFV11RVZMHqd-ky4YpLdcA)
+
+**Wav2Lip Preparation**
+
+```python
+pip install -r requirements.txt
+```
+
+Face detection [pre-trained model](https://www.adrianbulat.com/downloads/python-fan/s3fd-619a316812.pth)
+ should be downloaded to `face_detection/detection/sfd/s3fd.pth`
+
+***
 ### Dependencies
 * python3.6+
 * pytorch1.5+
