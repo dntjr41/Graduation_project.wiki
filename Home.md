@@ -1,12 +1,18 @@
-### Graduation Project - Re:Mind
+### Graduation Project - Re:Mind [Flask (Model)]
 ***
 
 * ### [Graduation Project Proposal(Youtube) - Re:Mind](https://youtu.be/V59beXzW11Y)
 * ### [Graduation Project Implementation(Youtube) - Re:Mind](https://youtu.be/JECVPx8Vpys)
+* ### [Graduation Project Final(Youtube) - Re:Mind]()
 
-# Re:Mind Setting
+***
+In order to use Re:Mind's Service, the Flutter must be installed in addition to the Flask Model. <br>
+Please go to the link and install the Flutter. <br>
+[Re:Mind Flutter Wiki Page](https://github.com/kozeldark/Flutter/wiki)
 
-## Setting computer
+# Re:Mind [Model] Setting
+
+## Setting Computer
 
 ### Require *Nvidia* GPU
 
@@ -65,7 +71,6 @@ Face detection [pre-trained model](https://www.adrianbulat.com/downloads/python-
 conda install -c conda-forge ffmpeg libsndfile
 pip install spleeter
 ```
-
 
 ***
 > Table Of Contents <br>
@@ -248,8 +253,13 @@ It can give us fun and meaningful memories to reminisce about loved ones.
 * Role
 
 <table>
-<tr> <td>심우석(201636417)</td> <td>Model Lightweight, Server</td> </tr>
-<tr> <td>오찬희(201735855)</td> <td>Model Lightweight, Modeling</td> </tr>
-<tr> <td>김다혜(201835414)</td> <td>Modeling, Flutter</td> </tr>
-<tr> <td>선다혜(201835466)</td> <td>Modeling, Flutter</td> </tr>
+<tr> <td>심우석(201636417)</td> <td>qkqh8639@gmail.com</td> <td>Lightweight, Flutter, Documentation</td> </tr>
+<tr> <td>오찬희(201735855)</td> <td>fasvvc@gmail.com</td> <td>Modeling, Lightweight, Documentation</td> </tr>
+<tr> <td>김다혜(201835414)</td> <td>ekgp3987@naver.com</td> <td>Modeling, Flutter, Documentation</td> </tr>
+<tr> <td>선다혜(201835466)</td> <td>adad05011@gachon.ac.kr</td> <td>Modeling, LightWeight, Documentation</td> </tr>
 </table>
+
+***
+### Copyright
+The file above is open source. Please contact us by [email](qkqh8639@gmail.com) <br>
+if you would like commercial use, except for non-commercial use.
